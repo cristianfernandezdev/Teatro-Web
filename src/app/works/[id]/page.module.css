@@ -1,0 +1,144 @@
+.main {
+    min-height: 100vh;
+    padding-bottom: 4rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 4rem;
+}
+
+.notFound {
+    min-height: 100vh;
+}
+
+.backLink {
+    display: inline-block;
+    margin-bottom: 3rem;
+    font-size: 0.9rem;
+    color: var(--gray-500);
+    transition: color 0.2s;
+}
+
+.backLink:hover {
+    color: var(--foreground);
+}
+
+/* BLOCK A */
+.headerBlock {
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+}
+
+.director {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--gray-500);
+    margin-bottom: 2rem;
+}
+
+.credits {
+    font-size: 0.9rem;
+    color: var(--gray-500);
+    font-style: italic;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* BLOCK B */
+.synopsisBlock {
+    margin-bottom: 6rem;
+    display: flex;
+    justify-content: center;
+}
+
+.synopsis {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    max-width: 700px;
+    text-align: center;
+}
+
+/* BLOCK C */
+.dossierBlock {
+    margin-bottom: 6rem;
+}
+
+.sectionLabel {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gray-500);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.dossierGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.dossierItem {
+    position: relative;
+}
+
+.dossierImage {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.dossierImage:hover {
+    transform: scale(1.02);
+    /* Slight zoom instead of color change */
+}
+
+/* BLOCK D */
+.videoBlock {
+    margin-bottom: 2rem;
+}
+
+.videoWrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    /* 16:9 Aspect Ratio */
+    height: 0;
+    background: var(--gray-100);
+}
+
+.videoWrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .director {
+        font-size: 1.2rem;
+    }
+
+    .dossierGrid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}

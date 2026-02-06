@@ -1,0 +1,106 @@
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 4rem;
+    background: rgba(255, 255, 255, 0.98);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.header.scrolled {
+    padding: 1rem 4rem;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.logo {
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: black;
+    text-align: center;
+}
+
+.nav {
+    position: absolute;
+    right: 4rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.link {
+    color: var(--foreground);
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    opacity: 0.7;
+}
+
+.link:hover {
+    opacity: 1;
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--foreground);
+    transition: width 0.3s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.link:hover::after {
+    width: 100%;
+}
+
+.searchBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    color: var(--foreground);
+    opacity: 0.7;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchBtn:hover {
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 1rem;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .nav {
+        display: none;
+        /* Hide Contact link on mobile as requested */
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+}
