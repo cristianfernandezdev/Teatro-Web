@@ -54,7 +54,7 @@
 
 .inputGroup {
     display: flex;
-    border-bottom: 1px solid black;
+    border-bottom: 1px solid var(--gray-500);
     padding-bottom: 0.5rem;
     max-width: 300px;
 }

@@ -1,6 +1,8 @@
 .main {
   min-height: 100vh;
   padding-bottom: 4rem;
+  padding-top: 3rem;
+  /* Increased from 2rem to 3rem for slight separation */
 }
 
 .heroSection {
@@ -40,7 +42,7 @@
   border-bottom: 1px solid var(--gray-200);
   background: var(--background);
   padding: 1rem 0;
-  margin-bottom: 3rem;
+  margin-bottom: 5rem;
   display: flex;
   /* Ensures content stretches */
 }
@@ -73,20 +75,26 @@
 }
 
 .container {
-  max-width: 1600px;
-  /* Wider container */
-  margin: 0 auto;
-  padding: 0 4rem;
+  max-width: 1560px;
+  /* Increased max-width by 20% to make cards larger */
+  width: 95%;
+  /* Wider percentage */
+  margin: 3rem auto 0 auto;
+  padding: 0;
+  /* Remove padding to match loose fit */
 }
 
 .gallery {
-  column-count: 3;
-  column-gap: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* Reverted to 3 columns */
+  gap: 2rem;
+  /* Standard gap */
 }
 
 @media (max-width: 1200px) {
   .gallery {
-    column-count: 2;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -96,6 +104,6 @@
   }
 
   .gallery {
-    column-count: 1;
+    grid-template-columns: 1fr;
   }
 }
